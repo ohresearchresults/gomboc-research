@@ -4,6 +4,8 @@
 
 A gömböc is a convex body of uniform density with exactly two equilibria on a horizontal plane: one stable and one unstable. It has a single stable resting pose. Várkonyi and Domokos [proved in 2006](https://www.gomboc.eu/docs/100.pdf) that such bodies exist; their example has a smooth curved surface. This repository is about the same question for polyhedra, where every face, edge and vertex is a possible resting point and the centre of mass moves whenever the shape is changed.
 
+📄 **Preprint** · [A homogeneous mono-monostatic polyhedron with 137 facets](paper/preprint.pdf) (PDF, 16 pages)
+
 ## Result
 
 **C622 is an explicit convex polyhedron with 176 vertices, 311 edges and 137 faces which, as a solid of uniform density, has exactly one stable and one unstable equilibrium.** It rests on one face, balances on one vertex, and has no other equilibrium, including borderline (degenerate) ones.

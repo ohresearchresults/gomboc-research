@@ -496,8 +496,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6053,
-      "sha256": "f847b1393c3b5962f8d3c42e928a033e8b7072075a10007119b0bdd3c30c2e6d"
+      "bytes": 6170,
+      "sha256": "25acdb253682dd61262e2a1a195919c161db01a2fc18b6497c57b39d6055d1ec"
     },
     {
       "path": "RIGHTS.md",
@@ -6208,6 +6208,11 @@
       "path": "materials/w51_exact_normal_root_filter-0b2838e3.md",
       "bytes": 9661,
       "sha256": "bc26cee79159824b44d0e7c8fc8a56278fcba0e3aa5bc0ff233ee857faf9fc1b"
+    },
+    {
+      "path": "paper/preprint.pdf",
+      "bytes": 370310,
+      "sha256": "82c9f9d547cb905e5901b0ae9c8cab0b534d247c133a7a395148666bab39d033"
     },
     {
       "path": "reports/README.md",
